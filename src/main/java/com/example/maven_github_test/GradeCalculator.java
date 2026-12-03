@@ -28,6 +28,21 @@ public class GradeCalculator {
             return "Fail";
         }
     }
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if(number < 0){
+            return false;
+        }
+        else if(number > 0){
+            return true;
+        }
+        else {
+        	return false;
+        }
+        
+    }
+
 
     public static void main(String[] args) {
 
