@@ -9,7 +9,8 @@ pipeline {
         DOCKER_IMAGE = "nagendraas612/jenkis-docker"
         IMAGE_TAG = "build-${BUILD_NUMBER}"
         PATH = "C:\\Users\\Student-A\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
-        DOCKER_HOST = "npipe:////./pipe/docker_cli"
+        DOCKER_HOST = "npipe:////./pipe/dockerDesktopLinuxEngine"
+        DOCKER_CONFIG = "C:\\Users\\Student-A\\.docker"
     }
 
     stages {
